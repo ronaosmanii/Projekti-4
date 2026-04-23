@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.layout {
+  width: 1000px;
+  margin: 30px auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(3, 200px);
+  grid-gap: 30px;
+}
+.layout .box {
+  border-radius: 20px;
+}
+.layout .red {
+  background-color: red;
+  grid-column: 1/-1;
+}
+.layout .blue {
+  background-color: blue;
+  grid-column: 1/3;
+  grid-row: 2/4;
+}
+.layout .green {
+  background-color: green;
+  grid-column: 3/5;
+}
+.layout .yellow {
+  background-color: yellow;
+}
+.layout .purple {
+  background-color: purple;
+  opacity: 40%;
+}/*# sourceMappingURL=style.css.map */
